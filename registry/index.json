@@ -224,12 +224,12 @@
       "schema": 2,
       "type": "ui",
       "requiresApi": 11,
-      "entryClass": "com.kajimi.hita.ui.mudpig.MudPigUiPlugin",
       "provides": [
         "hita.ui.mainTab",
         "com.kajimi.hita.ui.mudpig.play"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.kajimi.hita.ui.mudpig.MudPigUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.ai",
@@ -259,31 +259,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.ai.AiUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.ai"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": true,
-          "reason": "缺失时隐藏课表工具"
-        },
-        {
-          "capability": "hita.core.eas",
-          "version": "^0.3.0",
-          "optional": true,
-          "reason": "缺失时隐藏教务工具"
-        },
-        {
-          "capability": "hita.core.resource",
-          "version": "^0.1.0",
-          "optional": true,
-          "reason": "缺失时隐藏资源工具"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.ai.AiUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.announcement",
@@ -306,12 +287,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.announcement.AnnouncementUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.announcement"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.announcement.AnnouncementUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.appearance",
@@ -334,19 +315,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.appearance.AppearanceUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.appearance"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.host.theme",
-          "version": "*",
-          "optional": false,
-          "reason": "主题与字体由宿主提供"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.appearance.AppearanceUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.campus",
@@ -406,12 +380,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.community.CommunityUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.community"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.community.CommunityUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.compare",
@@ -434,19 +408,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.compare.CompareUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.compare"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.compare.CompareUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.credit",
@@ -469,19 +436,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.credit.CreditUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.credit"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.credit.CreditUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.eas",
@@ -511,19 +471,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.eas.EasUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.eas"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.eas",
-          "version": "^0.3.0",
-          "optional": false,
-          "reason": "教务成绩、考试与培养方案数据"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.eas.EasUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.group",
@@ -546,19 +499,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.group.GroupUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.group"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.group.GroupUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.homework",
@@ -588,12 +534,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.homework.HomeworkUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.homework"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.homework.HomeworkUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.links",
@@ -616,12 +562,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.links.LinksUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.links"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.links.LinksUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.live",
@@ -644,25 +590,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.live.LiveUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.live"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        },
-        {
-          "capability": "hita.host.live",
-          "version": "*",
-          "optional": false,
-          "reason": "直播课由宿主提供"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.live.LiveUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.news",
@@ -692,12 +625,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.news.NewsUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.news"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.news.NewsUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.notice",
@@ -720,12 +653,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.notice.NoticeUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.notice"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.notice.NoticeUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.reminder",
@@ -748,31 +681,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.reminder.ReminderUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.reminder"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        },
-        {
-          "capability": "hita.host.reminder",
-          "version": "*",
-          "optional": false,
-          "reason": "提醒由宿主调度"
-        },
-        {
-          "capability": "hita.host.background",
-          "version": "*",
-          "optional": false,
-          "reason": "后台任务由宿主调度"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.reminder.ReminderUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.resource",
@@ -802,19 +716,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.resourceSearch"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.resource",
-          "version": "^0.1.0",
-          "optional": false,
-          "reason": "读取课程资源数据"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.score",
@@ -837,19 +744,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.score"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.eas",
-          "version": "^0.3.0",
-          "optional": false,
-          "reason": "读取成绩数据"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.share",
@@ -872,19 +772,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.share.ShareUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.share"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.share.ShareUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.theta",
@@ -914,19 +807,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.theta"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.theta",
-          "version": "^0.1.0",
-          "optional": false,
-          "reason": "读取社区动态数据"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.timetable",
@@ -956,19 +842,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.timetable"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.timetable",
-          "version": "^0.2.0",
-          "optional": false,
-          "reason": "读取当前周与课程"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.todo",
@@ -1021,19 +900,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.training"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.eas",
-          "version": "^0.3.0",
-          "optional": false,
-          "reason": "读取培养方案数据"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.update",
@@ -1056,12 +928,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 14,
-      "entryClass": "com.stupidtree.hita.ui.update.UpdateUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.update"
       ],
-      "dependencies": []
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.update.UpdateUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.user",
@@ -1091,19 +963,12 @@
       "composeVersion": "1.9.4",
       "schema": 2,
       "type": "ui",
-      "requiresApi": 15,
-      "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin",
+      "requiresApi": 11,
       "provides": [
         "hita.ui.profile"
       ],
-      "dependencies": [
-        {
-          "capability": "hita.core.user",
-          "version": "^0.1.0",
-          "optional": false,
-          "reason": "读取用户资料"
-        }
-      ]
+      "dependencies": [],
+      "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin"
     }
   ],
   "presets": [
