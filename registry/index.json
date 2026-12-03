@@ -3,11 +3,11 @@
     {
       "id": "com.stupidtree.hita.plugin.campus",
       "name": "校园服务",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "apiVersion": 12,
-      "url": "https://github.com/oh-my-hita/registry/releases/download/plugins-0.10.3/plugin-campus.dex",
-      "sha256": "7995b6301d0a2396c0deec3d122c56db5e2fbdea731446a1a4c9f5698a6a8cff",
-      "size": 319608,
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/campus-core-v0.1.1/campus-core.dex",
+      "sha256": "8bc31c272998e3425c34f8bdeaf741abd68b1d4f0ea900efef5d2c0ca401129e",
+      "size": 236964,
       "entryClass": "com.stupidtree.hita.plugin.campus.CampusPlugin",
       "minHostApi": 12,
       "description": "T1 校园服务：校园卡、静音仓、图书馆智慧墙、实验中心。",
@@ -18,7 +18,7 @@
         "T1",
         "campus"
       ],
-      "repo": "https://github.com/oh-my-hita/registry",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
       "schema": 2,
       "type": "dex",
       "requiresApi": 12,
@@ -31,11 +31,11 @@
     {
       "id": "com.stupidtree.hita.plugin.todo",
       "name": "待办聚合",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "apiVersion": 12,
-      "url": "https://github.com/oh-my-hita/registry/releases/download/plugins-0.10.3/plugin-todo.dex",
-      "sha256": "66f90a0247775f7652573b6062066c7a3b2ef27a1b71ecca43fbe60f09ad27b6",
-      "size": 266792,
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/todo-core-v0.1.1/todo-core.dex",
+      "sha256": "ab438a2b2050fe842612a58fa6a3c5af122d87761c2b4e30ecd6ea70ff2b684a",
+      "size": 184080,
       "entryClass": "com.stupidtree.hita.plugin.todo.TodoPlugin",
       "minHostApi": 12,
       "description": "T1 待办聚合：Grader 作业与 GeniusTA 导入。",
@@ -46,7 +46,7 @@
         "T1",
         "todo"
       ],
-      "repo": "https://github.com/oh-my-hita/registry",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
       "schema": 2,
       "type": "dex",
       "requiresApi": 12,
@@ -59,15 +59,15 @@
     {
       "id": "com.stupidtree.hitax.eas",
       "name": "教务核心",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "apiVersion": 14,
-      "url": "https://github.com/oh-my-hita/eas-core/releases/download/v0.3.5/eas-core.dex",
-      "sha256": "333a34e2546543e1a7436c90c1d1d8570fc3f1534bf8090d9b0ccd49f8197795",
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/eas-core-v0.3.6/eas-core.dex",
+      "sha256": "60dc6e18e7a6e692f8def4bebdcee20a56d074d19b6ecc186d1a41218a71cbf8",
       "entryClass": "com.stupidtree.hitax.plugin.EasCorePlugin",
       "minHostApi": 14,
-      "description": "T1 教务 headless 核心（登录/成绩/考试/空教室/培养计划）",
+      "description": "T1 教务 headless 核心（认证/成绩/考试/空教室/培养计划/选课池）",
       "author": "OH-MY-HITA",
-      "repo": "https://github.com/oh-my-hita/eas-core",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
       "tags": [
         "HITA",
         "official",
@@ -77,11 +77,12 @@
       "type": "dex",
       "requiresApi": 14,
       "provides": [
-        "hita.core.eas"
+        "hita.core.eas",
+        "hita.core.courseCatalog"
       ],
       "dependencies": [],
       "manifest": "plugin.json",
-      "size": 757744
+      "size": 613388
     },
     {
       "id": "com.stupidtree.hitax.resource",
@@ -326,10 +327,10 @@
       "id": "com.stupidtree.hita.ui.campus",
       "name": "校园",
       "version": "0.1.0",
-      "url": "https://github.com/oh-my-hita/registry/releases/download/plugins-0.10.3/plugin-campus-ui.apk",
-      "sha256": "cc655e36086f0850b4d501d1f1d4d878649089c5076d574837767d699697ed16",
-      "size": 1179070,
-      "minHostApi": 12,
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-campus-v0.1.0/ui-campus.apk",
+      "sha256": "ba229ebfe65e4b28cc08a3e39cf5e2e76388f84e41feeabf7faba901b15c753d",
+      "size": 758992,
+      "minHostApi": 15,
       "description": "校园卡、静音仓、图书馆与实验中心（3.3.x）",
       "author": "OH-MY-HITA",
       "tags": [
@@ -341,11 +342,11 @@
         "hita.ui.campus"
       ],
       "composeVersion": "1.9.4",
-      "repo": "https://github.com/oh-my-hita/registry",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
       "manual": true,
       "schema": 2,
       "type": "ui",
-      "requiresApi": 12,
+      "requiresApi": 15,
       "entryClass": "com.stupidtree.hita.plugin.campusui.CampusUiPlugin",
       "provides": [
         "hita.ui.campus"
@@ -720,7 +721,14 @@
       "provides": [
         "hita.ui.resourceSearch"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.resource",
+          "version": "^0.1.0",
+          "optional": false,
+          "reason": "读取课程资源数据"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin"
     },
     {
@@ -748,7 +756,14 @@
       "provides": [
         "hita.ui.score"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.eas",
+          "version": "^0.3.0",
+          "optional": false,
+          "reason": "读取成绩数据"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin"
     },
     {
@@ -811,7 +826,14 @@
       "provides": [
         "hita.ui.theta"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.theta",
+          "version": "^0.1.0",
+          "optional": false,
+          "reason": "读取社区动态数据"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin"
     },
     {
@@ -846,17 +868,24 @@
       "provides": [
         "hita.ui.timetable"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.timetable",
+          "version": "^0.2.0",
+          "optional": false,
+          "reason": "读取当前周与课程"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin"
     },
     {
       "id": "com.stupidtree.hita.ui.todo",
       "name": "待办聚合",
       "version": "0.1.0",
-      "url": "https://github.com/oh-my-hita/registry/releases/download/plugins-0.10.3/plugin-todo-ui.apk",
-      "sha256": "e6591fa8f70e7530a5f0c887200b5c836489c6b950fd4cb143a076dae1846604",
-      "size": 1022818,
-      "minHostApi": 12,
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-todo-v0.1.0/ui-todo.apk",
+      "sha256": "b47545ffaece3a2a31deab2ab55d563dffd27b40dc2b51a5ab72e9f397a64bd4",
+      "size": 709932,
+      "minHostApi": 15,
       "description": "Grader 与 GeniusTA 合并待办（3.3.x）",
       "author": "OH-MY-HITA",
       "tags": [
@@ -868,16 +897,23 @@
         "hita.ui.todo"
       ],
       "composeVersion": "1.9.4",
-      "repo": "https://github.com/oh-my-hita/registry",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
       "manual": true,
       "schema": 2,
       "type": "ui",
-      "requiresApi": 12,
+      "requiresApi": 15,
       "entryClass": "com.stupidtree.hita.plugin.todoui.TodoUiPlugin",
       "provides": [
         "hita.ui.todo"
       ],
-      "dependencies": []
+      "dependencies": [
+        {
+          "capability": "hita.core.todo",
+          "version": "^0.1.0",
+          "optional": false,
+          "reason": "待办数据由 todo 核心提供"
+        }
+      ]
     },
     {
       "id": "com.stupidtree.hita.ui.training",
@@ -904,7 +940,14 @@
       "provides": [
         "hita.ui.training"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.eas",
+          "version": "^0.3.0",
+          "optional": false,
+          "reason": "读取培养方案数据"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin"
     },
     {
@@ -967,7 +1010,14 @@
       "provides": [
         "hita.ui.profile"
       ],
-      "dependencies": [],
+      "dependencies": [
+        {
+          "capability": "hita.core.user",
+          "version": "^0.1.0",
+          "optional": false,
+          "reason": "读取用户资料"
+        }
+      ],
       "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin"
     }
   ],
