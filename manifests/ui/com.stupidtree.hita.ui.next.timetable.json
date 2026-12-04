@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "id": "com.stupidtree.hita.ui.next.timetable",
+  "type": "ui",
+  "name": "现代周课表",
+  "version": "0.1.0",
+  "trustTier": "official",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "requiresApi": 15,
+  "apiVersion": 15,
+  "minHostApi": 15,
+  "minSdk": 23,
+  "entryClass": "com.stupidtree.hita.ui.next.timetable.NextTimetableUiPlugin",
+  "provides": [
+    "hita.ui.next.timetable"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.timetable",
+      "version": "^0.2.0",
+      "reason": "读取学期课表、节次时间轴与每周课程安排"
+    }
+  ],
+  "permissions": [],
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-timetable-v0.1.0/ui-next-timetable.apk",
+  "sha256": "f5f611ea5a2e3b6cb3d33497154531e277ae210a52e9a41bdad0dc9acf828d71",
+  "size": 787988,
+  "artifact": {
+    "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-timetable-v0.1.0/ui-next-timetable.apk",
+    "sha256": "f5f611ea5a2e3b6cb3d33497154531e277ae210a52e9a41bdad0dc9acf828d71",
+    "size": 787988
+  },
+  "yanked": false,
+  "versions": [
+    {
+      "schema": 2,
+      "id": "com.stupidtree.hita.ui.next.timetable",
+      "type": "ui",
+      "version": "0.1.0",
+      "requiresApi": 15,
+      "apiVersion": 15,
+      "minHostApi": 15,
+      "minSdk": 23,
+      "entryClass": "com.stupidtree.hita.ui.next.timetable.NextTimetableUiPlugin",
+      "provides": [
+        "hita.ui.next.timetable"
+      ],
+      "dependencies": [
+        {
+          "capability": "hita.core.timetable",
+          "version": "^0.2.0",
+          "reason": "读取学期课表、节次时间轴与每周课程安排"
+        }
+      ],
+      "permissions": [],
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-timetable-v0.1.0/ui-next-timetable.apk",
+      "sha256": "f5f611ea5a2e3b6cb3d33497154531e277ae210a52e9a41bdad0dc9acf828d71",
+      "size": 787988,
+      "artifact": {
+        "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-timetable-v0.1.0/ui-next-timetable.apk",
+        "sha256": "f5f611ea5a2e3b6cb3d33497154531e277ae210a52e9a41bdad0dc9acf828d71",
+        "size": 787988
+      },
+      "yanked": false,
+      "composeVersion": "1.9.4",
+      "capabilities": [
+        "hita.ui.next.timetable"
+      ]
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "capabilities": [
+    "hita.ui.next.timetable"
+  ],
+  "description": "OH-MY-HITA Next 原创现代周课表插件：支持手势切周、8 色矿物墨色课程块、重叠冲突标识、今日实时时间线与课程详情抽屉。"
+}
