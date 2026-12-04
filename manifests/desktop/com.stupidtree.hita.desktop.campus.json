@@ -1,0 +1,32 @@
+{
+  "id": "com.stupidtree.hita.desktop.campus",
+  "name": "校园服务",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "url": "https://github.com/kajimi16/OH-MY-HITA/releases/download/desktop-plugins-v0.3.0/desktop-campus.jar",
+  "sha256": "d9e681378c71218ab89b07e4db7f577228f7ba8c4ba3c2f178e7d5db7fcaef9c",
+  "size": 128470,
+  "entryClass": "com.stupidtree.hita.desktop.campus.CampusDesktopPlugin",
+  "minHostApi": 2,
+  "description": "OH-MY-HITA 桌面端只读校园服务官方插件：支持教务空教室查询（按教学楼/日期/连续节次/关键词）、大学城图书馆智慧墙汇总及静音舱空闲时段查看。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "desktop",
+    "campus",
+    "classroom",
+    "library",
+    "hitsz"
+  ],
+  "repo": "https://github.com/kajimi16/OH-MY-HITA",
+  "schema": 2,
+  "type": "jar",
+  "requiresApi": 2,
+  "provides": [
+    "hita.desktop.campus"
+  ],
+  "dependencies": [],
+  "manifest": "META-INF/plugin.json",
+  "trustTier": "official"
+}
