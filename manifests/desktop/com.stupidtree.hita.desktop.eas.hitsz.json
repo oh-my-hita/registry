@@ -1,0 +1,30 @@
+{
+  "id": "com.stupidtree.hita.desktop.eas.hitsz",
+  "name": "深圳教务",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "url": "https://github.com/kajimi16/OH-MY-HITA/releases/download/desktop-plugins-v0.1.0/desktop-eas-hitsz.jar",
+  "sha256": "38f65f9a243bcce6d32d6ab147e5f279deffaf712b4daf8c813a151cd0ee9be7",
+  "size": 171494,
+  "entryClass": "com.stupidtree.hita.desktop.eas.hitsz.HitszEasDesktopPlugin",
+  "minHostApi": 2,
+  "description": "HITSZ 深圳教务桌面端官方插件：支持教务系统登录、会话持久化与一键导入当前学期课表。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "desktop",
+    "eas",
+    "hitsz"
+  ],
+  "repo": "https://github.com/kajimi16/OH-MY-HITA",
+  "schema": 2,
+  "type": "jar",
+  "requiresApi": 2,
+  "provides": [
+    "hita.desktop.eas.hitsz"
+  ],
+  "dependencies": [],
+  "manifest": "META-INF/plugin.json",
+  "trustTier": "official"
+}
