@@ -1,0 +1,31 @@
+{
+  "id": "com.stupidtree.hita.desktop.score",
+  "name": "成绩与 GPA",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "url": "https://github.com/kajimi16/OH-MY-HITA/releases/download/desktop-plugins-v0.2.0/desktop-score.jar",
+  "sha256": "59fdb6346a674aaaa781c7abe934d40d586f703fb723c754b5ccfdb32f390286",
+  "size": 257902,
+  "entryClass": "com.stupidtree.hita.desktop.score.ScoreDesktopPlugin",
+  "minHostApi": 2,
+  "description": "OH-MY-HITA 桌面端成绩查询与 GPA 分析官方插件：支持多学期/全学期切换、4.0/4.3 GPA 与学分加权均分分析、课程筛选与模拟 GPA 试算、单科成绩明细及脱敏报告导出。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "desktop",
+    "score",
+    "gpa",
+    "hitsz"
+  ],
+  "repo": "https://github.com/kajimi16/OH-MY-HITA",
+  "schema": 2,
+  "type": "jar",
+  "requiresApi": 2,
+  "provides": [
+    "hita.desktop.score"
+  ],
+  "dependencies": [],
+  "manifest": "META-INF/plugin.json",
+  "trustTier": "official"
+}
