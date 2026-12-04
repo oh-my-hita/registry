@@ -1,0 +1,31 @@
+{
+  "id": "com.stupidtree.hita.desktop.homework",
+  "name": "作业与实验 (Grader & GeniusTA)",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "url": "https://github.com/kajimi16/OH-MY-HITA/releases/download/desktop-plugins-v0.1.0/desktop-homework.jar",
+  "sha256": "fb1edfc11a38a6eca9c1057269689249441b71dd5f43adcfbfe6a54b6dbc0cf5",
+  "size": 268716,
+  "entryClass": "com.stupidtree.hita.desktop.homework.HomeworkDesktopPlugin",
+  "minHostApi": 2,
+  "description": "Grader & GeniusTA 桌面端官方插件：支持课程作业资源浏览、实验报告提交与今日日程 DDL 同步。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "desktop",
+    "homework",
+    "grader",
+    "geniusta"
+  ],
+  "repo": "https://github.com/kajimi16/OH-MY-HITA",
+  "schema": 2,
+  "type": "jar",
+  "requiresApi": 2,
+  "provides": [
+    "hita.desktop.homework"
+  ],
+  "dependencies": [],
+  "manifest": "META-INF/plugin.json",
+  "trustTier": "official"
+}

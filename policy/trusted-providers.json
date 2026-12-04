@@ -2,7 +2,8 @@
   "schema": 1,
   "officialRepos": [
     "https://github.com/oh-my-hita/official-plugins",
-    "https://github.com/oh-my-hita/"
+    "https://github.com/oh-my-hita/",
+    "https://github.com/kajimi16/OH-MY-HITA"
   ],
   "verifiedProviders": {}
 }
