@@ -1,0 +1,75 @@
+{
+  "schema": 2,
+  "id": "com.stupidtree.hita.ui.next.study",
+  "type": "ui",
+  "name": "学习",
+  "version": "0.1.0",
+  "trustTier": "official",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "requiresApi": 15,
+  "apiVersion": 15,
+  "minHostApi": 15,
+  "minSdk": 23,
+  "entryClass": "com.stupidtree.hita.ui.next.study.NextStudyUiPlugin",
+  "provides": [
+    "hita.ui.next.study"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.eas",
+      "version": "^0.3.0",
+      "reason": "查询成绩、培养方案与空教室等教务信息"
+    }
+  ],
+  "permissions": [],
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-study-v0.1.0/ui-next-study.apk",
+  "sha256": "7583135ea1b923b46e88d60131deeb65582309d0c969aac195d45f230f8b7fd4",
+  "size": 832752,
+  "artifact": {
+    "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-study-v0.1.0/ui-next-study.apk",
+    "sha256": "7583135ea1b923b46e88d60131deeb65582309d0c969aac195d45f230f8b7fd4",
+    "size": 832752
+  },
+  "yanked": false,
+  "versions": [
+    {
+      "schema": 2,
+      "id": "com.stupidtree.hita.ui.next.study",
+      "type": "ui",
+      "version": "0.1.0",
+      "requiresApi": 15,
+      "apiVersion": 15,
+      "minHostApi": 15,
+      "minSdk": 23,
+      "entryClass": "com.stupidtree.hita.ui.next.study.NextStudyUiPlugin",
+      "provides": [
+        "hita.ui.next.study"
+      ],
+      "dependencies": [
+        {
+          "capability": "hita.core.eas",
+          "version": "^0.3.0",
+          "reason": "查询成绩、培养方案与空教室等教务信息"
+        }
+      ],
+      "permissions": [],
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-study-v0.1.0/ui-next-study.apk",
+      "sha256": "7583135ea1b923b46e88d60131deeb65582309d0c969aac195d45f230f8b7fd4",
+      "size": 832752,
+      "artifact": {
+        "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-study-v0.1.0/ui-next-study.apk",
+        "sha256": "7583135ea1b923b46e88d60131deeb65582309d0c969aac195d45f230f8b7fd4",
+        "size": 832752
+      },
+      "yanked": false,
+      "composeVersion": "1.9.4",
+      "capabilities": [
+        "hita.ui.next.study"
+      ]
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "capabilities": [
+    "hita.ui.next.study"
+  ]
+}

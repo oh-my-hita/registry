@@ -545,5 +545,117 @@
       "preview"
     ],
     "author": "OH-MY-HITA"
+  },
+  {
+    "id": "oh-my-hita-next",
+    "name": "OH-MY-HITA Next",
+    "version": "0.1.0",
+    "source": "OH-MY-HITA Original",
+    "minHostApi": 15,
+    "shell": "oh-my-hita-next",
+    "author": "OH-MY-HITA",
+    "repo": "https://github.com/oh-my-hita/official-plugins",
+    "description": "OH-MY-HITA 原创现代整合包：采用 Quiet Craft 学院视觉语言与精简 4-Tab 架构（今日 / 课表 / 学习 / 我的），聚合课表、教务成绩、培养方案、空教室与作业实验。",
+    "migration": [
+      "timetable.ics"
+    ],
+    "tags": [
+      "OH-MY-HITA",
+      "next",
+      "material3",
+      "整合包"
+    ],
+    "plugins": [
+      {
+        "id": "com.stupidtree.hitax.timetable",
+        "kind": "dex",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hitax.eas",
+        "kind": "dex",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.plugin.todo",
+        "kind": "dex",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hitax.user",
+        "kind": "dex",
+        "required": false
+      },
+      {
+        "id": "com.stupidtree.hitax.resource",
+        "kind": "dex",
+        "required": false
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.today",
+        "kind": "ui",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.timetable",
+        "kind": "ui",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.study",
+        "kind": "ui",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.profile",
+        "kind": "ui",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.todo",
+        "kind": "ui",
+        "required": false
+      },
+      {
+        "id": "com.stupidtree.hita.ui.ai",
+        "kind": "ui",
+        "required": false
+      },
+      {
+        "id": "com.stupidtree.hita.ui.resource",
+        "kind": "ui",
+        "required": false
+      }
+    ],
+    "tabs": [
+      {
+        "id": "com.stupidtree.hita.ui.next.today",
+        "title": "今日",
+        "order": 0,
+        "iconAsset": "builtin:today",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.timetable",
+        "title": "课表",
+        "order": 1,
+        "iconAsset": "builtin:timetable",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.study",
+        "title": "学习",
+        "order": 2,
+        "iconAsset": "builtin:blog",
+        "required": true
+      },
+      {
+        "id": "com.stupidtree.hita.ui.next.profile",
+        "title": "我的",
+        "order": 3,
+        "iconAsset": "builtin:navigation",
+        "required": true
+      }
+    ]
   }
 ]

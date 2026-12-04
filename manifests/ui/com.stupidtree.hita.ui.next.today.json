@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "com.stupidtree.hita.ui.next.today",
+  "type": "ui",
+  "name": "今日",
+  "version": "0.1.0",
+  "trustTier": "official",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "requiresApi": 15,
+  "apiVersion": 15,
+  "minHostApi": 15,
+  "minSdk": 23,
+  "entryClass": "com.stupidtree.hita.ui.next.today.NextTodayUiPlugin",
+  "provides": [
+    "hita.ui.next.today"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.timetable",
+      "version": "^0.2.0",
+      "reason": "读取今日课程时间线与当前周次"
+    },
+    {
+      "capability": "hita.core.todo",
+      "version": "^0.1.0",
+      "optional": true,
+      "reason": "展示临近截止作业与实验提醒"
+    },
+    {
+      "capability": "hita.core.eas",
+      "version": "^0.3.0",
+      "optional": true,
+      "reason": "展示近期考试安排速览"
+    }
+  ],
+  "permissions": [],
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-today-v0.1.0/ui-next-today.apk",
+  "sha256": "2fd48d8a48e922fed659d39809224d0c4bdea13da11c08d0d7ae5d6b6f8d3471",
+  "size": 798592,
+  "artifact": {
+    "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-today-v0.1.0/ui-next-today.apk",
+    "sha256": "2fd48d8a48e922fed659d39809224d0c4bdea13da11c08d0d7ae5d6b6f8d3471",
+    "size": 798592
+  },
+  "yanked": false,
+  "versions": [
+    {
+      "schema": 2,
+      "id": "com.stupidtree.hita.ui.next.today",
+      "type": "ui",
+      "version": "0.1.0",
+      "requiresApi": 15,
+      "apiVersion": 15,
+      "minHostApi": 15,
+      "minSdk": 23,
+      "entryClass": "com.stupidtree.hita.ui.next.today.NextTodayUiPlugin",
+      "provides": [
+        "hita.ui.next.today"
+      ],
+      "dependencies": [
+        {
+          "capability": "hita.core.timetable",
+          "version": "^0.2.0",
+          "reason": "读取今日课程时间线与当前周次"
+        },
+        {
+          "capability": "hita.core.todo",
+          "version": "^0.1.0",
+          "optional": true,
+          "reason": "展示临近截止作业与实验提醒"
+        },
+        {
+          "capability": "hita.core.eas",
+          "version": "^0.3.0",
+          "optional": true,
+          "reason": "展示近期考试安排速览"
+        }
+      ],
+      "permissions": [],
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-today-v0.1.0/ui-next-today.apk",
+      "sha256": "2fd48d8a48e922fed659d39809224d0c4bdea13da11c08d0d7ae5d6b6f8d3471",
+      "size": 798592,
+      "artifact": {
+        "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-today-v0.1.0/ui-next-today.apk",
+        "sha256": "2fd48d8a48e922fed659d39809224d0c4bdea13da11c08d0d7ae5d6b6f8d3471",
+        "size": 798592
+      },
+      "yanked": false,
+      "composeVersion": "1.9.4",
+      "capabilities": [
+        "hita.ui.next.today"
+      ]
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "capabilities": [
+    "hita.ui.next.today"
+  ]
+}

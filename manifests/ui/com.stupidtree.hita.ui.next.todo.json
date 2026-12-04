@@ -1,0 +1,87 @@
+{
+  "schema": 2,
+  "id": "com.stupidtree.hita.ui.next.todo",
+  "type": "ui",
+  "name": "作业与实验",
+  "version": "0.1.0",
+  "trustTier": "official",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "requiresApi": 15,
+  "apiVersion": 15,
+  "minHostApi": 15,
+  "minSdk": 23,
+  "entryClass": "com.stupidtree.hita.ui.next.todo.NextTodoUiPlugin",
+  "provides": [
+    "hita.ui.next.todo"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.todo",
+      "version": "^0.1.0",
+      "reason": "聚合 Grader 与 GeniusTA 作业及实验待办"
+    },
+    {
+      "capability": "hita.core.resource",
+      "version": "^0.1.0",
+      "optional": true,
+      "reason": "按作业课程关键词快捷检索课程资料"
+    }
+  ],
+  "permissions": [],
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-todo-v0.1.0/ui-next-todo.apk",
+  "sha256": "54fc7f4192795897e3fbd30dca98f22acf2f6ccfb9f996e5a9d3e8ddae347470",
+  "size": 824408,
+  "artifact": {
+    "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-todo-v0.1.0/ui-next-todo.apk",
+    "sha256": "54fc7f4192795897e3fbd30dca98f22acf2f6ccfb9f996e5a9d3e8ddae347470",
+    "size": 824408
+  },
+  "yanked": false,
+  "versions": [
+    {
+      "schema": 2,
+      "id": "com.stupidtree.hita.ui.next.todo",
+      "type": "ui",
+      "version": "0.1.0",
+      "requiresApi": 15,
+      "apiVersion": 15,
+      "minHostApi": 15,
+      "minSdk": 23,
+      "entryClass": "com.stupidtree.hita.ui.next.todo.NextTodoUiPlugin",
+      "provides": [
+        "hita.ui.next.todo"
+      ],
+      "dependencies": [
+        {
+          "capability": "hita.core.todo",
+          "version": "^0.1.0",
+          "reason": "聚合 Grader 与 GeniusTA 作业及实验待办"
+        },
+        {
+          "capability": "hita.core.resource",
+          "version": "^0.1.0",
+          "optional": true,
+          "reason": "按作业课程关键词快捷检索课程资料"
+        }
+      ],
+      "permissions": [],
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-todo-v0.1.0/ui-next-todo.apk",
+      "sha256": "54fc7f4192795897e3fbd30dca98f22acf2f6ccfb9f996e5a9d3e8ddae347470",
+      "size": 824408,
+      "artifact": {
+        "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-todo-v0.1.0/ui-next-todo.apk",
+        "sha256": "54fc7f4192795897e3fbd30dca98f22acf2f6ccfb9f996e5a9d3e8ddae347470",
+        "size": 824408
+      },
+      "yanked": false,
+      "composeVersion": "1.9.4",
+      "capabilities": [
+        "hita.ui.next.todo"
+      ]
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "capabilities": [
+    "hita.ui.next.todo"
+  ]
+}
