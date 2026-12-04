@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.reminder",
+  "name": "上课提醒",
+  "version": "0.1.3",
+  "url": "https://github.com/oh-my-hita/ui-reminder/releases/download/v0.1.3/plugin.apk",
+  "sha256": "3ccaf56521b1fa5c8f679874135031ff545f4b6f4e3e65f05520412ca98f488e",
+  "size": 873653,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-reminder",
+  "capabilities": [
+    "hita.ui.reminder"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.reminder"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.reminder.ReminderUiPlugin",
+  "trustTier": "official"
+}

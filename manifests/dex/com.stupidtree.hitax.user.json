@@ -1,0 +1,28 @@
+{
+  "id": "com.stupidtree.hitax.user",
+  "name": "个人主页核心",
+  "version": "0.1.1",
+  "apiVersion": 11,
+  "url": "https://github.com/oh-my-hita/user-core/releases/download/v0.1.1/user-core.dex",
+  "sha256": "de481603c1b6b8f432cfbc6b9957bd8366f7058cd293c4fbb26b124b86af6b78",
+  "entryClass": "com.stupidtree.hitax.plugin.UserCorePlugin",
+  "minHostApi": 11,
+  "description": "T1 本地用户会话 preview",
+  "author": "OH-MY-HITA",
+  "repo": "https://github.com/oh-my-hita/user-core",
+  "tags": [
+    "HITA",
+    "official",
+    "T1"
+  ],
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 11,
+  "provides": [
+    "hita.core.user"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "size": 5476,
+  "trustTier": "official"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "com.stupidtree.hitax.resource",
+  "name": "课程资源核心",
+  "version": "0.1.0",
+  "apiVersion": 11,
+  "url": "https://github.com/oh-my-hita/resource-core/releases/download/v0.1.0/resource-core.dex",
+  "sha256": "7401052726ffcd75bee351b608932f3903cc6e1b511cbfd8ce7191e7ad4bf418",
+  "entryClass": "com.stupidtree.hitax.plugin.ResourceCorePlugin",
+  "minHostApi": 11,
+  "description": "T1 课程资源/教师数据核心",
+  "author": "OH-MY-HITA",
+  "repo": "https://github.com/oh-my-hita/resource-core",
+  "tags": [
+    "HITA",
+    "official",
+    "T1"
+  ],
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 11,
+  "provides": [
+    "hita.core.resource"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "size": 48664,
+  "trustTier": "official"
+}

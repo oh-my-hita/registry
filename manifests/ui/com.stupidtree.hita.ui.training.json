@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.training",
+  "name": "培养方案",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-training/releases/download/v0.1.1/plugin.apk",
+  "sha256": "b34efdddf13a3307ef567062655fa0037af77ea5ca96b8f26d26348428e55352",
+  "size": 871440,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-training",
+  "capabilities": [
+    "hita.ui.training"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.training"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.eas",
+      "version": "^0.3.0",
+      "optional": false,
+      "reason": "读取培养方案数据"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin",
+  "trustTier": "official"
+}

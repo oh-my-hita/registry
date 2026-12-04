@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.eas",
+  "name": "教务",
+  "version": "0.2.1",
+  "url": "https://github.com/oh-my-hita/ui-eas/releases/download/v0.2.1/plugin.apk",
+  "sha256": "0d637e475bf147000fa406ffb27a28f2f120c17f7056188ee25ca00c9c211e04",
+  "size": 885422,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-eas",
+  "capabilities": [
+    "hita.ui.eas"
+  ],
+  "mainTabs": [
+    {
+      "id": "eas",
+      "title": "教务",
+      "order": 60
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.eas"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.eas.EasUiPlugin",
+  "trustTier": "official"
+}

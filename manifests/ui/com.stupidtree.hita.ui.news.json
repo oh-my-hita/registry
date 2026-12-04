@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.news",
+  "name": "资讯",
+  "version": "0.1.4",
+  "url": "https://github.com/oh-my-hita/ui-news/releases/download/v0.1.4/plugin.apk",
+  "sha256": "35907ac2dfb996a7c46ace97f591d62b1c6b7c81a426c4a6e1296c38a17ac01e",
+  "size": 877264,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-news",
+  "capabilities": [
+    "hita.ui.news"
+  ],
+  "mainTabs": [
+    {
+      "id": "news",
+      "title": "资讯",
+      "order": 20
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.news"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.news.NewsUiPlugin",
+  "trustTier": "official"
+}

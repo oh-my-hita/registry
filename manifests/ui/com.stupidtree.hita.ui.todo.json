@@ -1,0 +1,38 @@
+{
+  "id": "com.stupidtree.hita.ui.todo",
+  "name": "待办聚合",
+  "version": "0.1.0",
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-todo-v0.1.0/ui-todo.apk",
+  "sha256": "b47545ffaece3a2a31deab2ab55d563dffd27b40dc2b51a5ab72e9f397a64bd4",
+  "size": 709932,
+  "minHostApi": 15,
+  "description": "Grader 与 GeniusTA 合并待办（3.3.x）",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "todo"
+  ],
+  "capabilities": [
+    "hita.ui.todo"
+  ],
+  "composeVersion": "1.9.4",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "manual": true,
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 15,
+  "entryClass": "com.stupidtree.hita.plugin.todoui.TodoUiPlugin",
+  "provides": [
+    "hita.ui.todo"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.todo",
+      "version": "^0.1.0",
+      "optional": false,
+      "reason": "待办数据由 todo 核心提供"
+    }
+  ],
+  "trustTier": "official"
+}

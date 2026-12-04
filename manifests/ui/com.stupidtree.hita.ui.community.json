@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.community",
+  "name": "深圳课程浏览",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-community/releases/download/v0.1.1/plugin.apk",
+  "sha256": "e945e8e4ebedaaba252009f33d3e855e0ddb6569201ac25c40863f6300b65f22",
+  "size": 889116,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-community",
+  "capabilities": [
+    "hita.ui.community"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.community"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.community.CommunityUiPlugin",
+  "trustTier": "official"
+}

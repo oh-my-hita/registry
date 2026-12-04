@@ -1,0 +1,28 @@
+{
+  "id": "com.stupidtree.hitax.theta",
+  "name": "社区话题核心",
+  "version": "0.1.3",
+  "apiVersion": 11,
+  "url": "https://github.com/oh-my-hita/theta-core/releases/download/v0.1.3/theta-core.dex",
+  "sha256": "d73d96fa10ef1cd9a848e452b34a6fe7429b5794c51314edc03194d6451c1fe2",
+  "entryClass": "com.stupidtree.hitax.plugin.ThetaCorePlugin",
+  "minHostApi": 11,
+  "description": "T1 社区话题数据核心 preview",
+  "author": "OH-MY-HITA",
+  "repo": "https://github.com/oh-my-hita/theta-core",
+  "tags": [
+    "HITA",
+    "official",
+    "T1"
+  ],
+  "size": 59284,
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 11,
+  "provides": [
+    "hita.core.theta"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "trustTier": "official"
+}

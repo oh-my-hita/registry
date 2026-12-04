@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.links",
+  "name": "实用网址",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-links/releases/download/v0.1.2/plugin.apk",
+  "sha256": "13689583eea97e913f92313ddae630ccffd128d7c52688394d2bf60116ec5917",
+  "size": 862859,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-links",
+  "capabilities": [
+    "hita.ui.links"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.links"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.links.LinksUiPlugin",
+  "trustTier": "official"
+}

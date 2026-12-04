@@ -1,0 +1,43 @@
+{
+  "id": "com.stupidtree.hita.ui.user",
+  "name": "个人主页",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-user/releases/download/v0.1.1/plugin.apk",
+  "sha256": "7e2aeacecc3ab16791329ea923de08cb58f7455e4691f8d192fb31d20d079c81",
+  "size": 873888,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-user",
+  "capabilities": [
+    "hita.ui.profile"
+  ],
+  "mainTabs": [
+    {
+      "id": "profile",
+      "title": "我的",
+      "order": 40
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.profile"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.user",
+      "version": "^0.1.0",
+      "optional": false,
+      "reason": "读取用户资料"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin",
+  "trustTier": "official"
+}

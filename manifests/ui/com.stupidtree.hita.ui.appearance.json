@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.appearance",
+  "name": "外观与字体",
+  "version": "0.1.3",
+  "url": "https://github.com/oh-my-hita/ui-appearance/releases/download/v0.1.3/plugin.apk",
+  "sha256": "f2a98c1d1565e05dd19e6febd7d2f967a243300adb0145a6e928a2b72f90a5f1",
+  "size": 871179,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-appearance",
+  "capabilities": [
+    "hita.ui.appearance"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.appearance"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.appearance.AppearanceUiPlugin",
+  "trustTier": "official"
+}

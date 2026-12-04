@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.group",
+  "name": "课表组合",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-group/releases/download/v0.1.2/plugin.apk",
+  "sha256": "5ddd9541a80201299542c63393e519f5bf35f2938d513931ca89053b42b6dea8",
+  "size": 880121,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-group",
+  "capabilities": [
+    "hita.ui.group"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.group"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.group.GroupUiPlugin",
+  "trustTier": "official"
+}

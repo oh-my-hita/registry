@@ -1,0 +1,43 @@
+{
+  "id": "com.stupidtree.hita.ui.timetable",
+  "name": "课表",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-timetable/releases/download/v0.1.2/plugin.apk",
+  "sha256": "7eb39169053e3b2079c45ae198176197a7b1fd4c070d321a4a7270645c76c071",
+  "size": 880949,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-timetable",
+  "capabilities": [
+    "hita.ui.timetable"
+  ],
+  "mainTabs": [
+    {
+      "id": "timetable",
+      "title": "课表",
+      "order": 0
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.timetable"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.timetable",
+      "version": "^0.2.0",
+      "optional": false,
+      "reason": "读取当前周与课程"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin",
+  "trustTier": "official"
+}

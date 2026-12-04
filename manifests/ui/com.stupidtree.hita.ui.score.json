@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.score",
+  "name": "成绩分析",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-score/releases/download/v0.1.2/plugin.apk",
+  "sha256": "b1437346c7de4abc416aff1c990fdf3a823fc3e558beaa763b33a792a49488c6",
+  "size": 865633,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-score",
+  "capabilities": [
+    "hita.ui.score"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.score"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.eas",
+      "version": "^0.3.0",
+      "optional": false,
+      "reason": "读取成绩数据"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin",
+  "trustTier": "official"
+}

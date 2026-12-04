@@ -1,0 +1,38 @@
+{
+  "id": "com.stupidtree.hita.ui.campus",
+  "name": "校园",
+  "version": "0.1.0",
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-campus-v0.1.0/ui-campus.apk",
+  "sha256": "ba229ebfe65e4b28cc08a3e39cf5e2e76388f84e41feeabf7faba901b15c753d",
+  "size": 758992,
+  "minHostApi": 15,
+  "description": "校园卡、静音仓、图书馆与实验中心（3.3.x）",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "campus"
+  ],
+  "capabilities": [
+    "hita.ui.campus"
+  ],
+  "composeVersion": "1.9.4",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "manual": true,
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 15,
+  "entryClass": "com.stupidtree.hita.plugin.campusui.CampusUiPlugin",
+  "provides": [
+    "hita.ui.campus"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.campus",
+      "version": "^0.1.0",
+      "optional": false,
+      "reason": "校园卡与图书馆数据由校园服务提供"
+    }
+  ],
+  "trustTier": "official"
+}

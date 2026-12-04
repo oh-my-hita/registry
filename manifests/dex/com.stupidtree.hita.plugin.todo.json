@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.plugin.todo",
+  "name": "待办聚合",
+  "version": "0.1.1",
+  "apiVersion": 12,
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/todo-core-v0.1.1/todo-core.dex",
+  "sha256": "ab438a2b2050fe842612a58fa6a3c5af122d87761c2b4e30ecd6ea70ff2b684a",
+  "size": 184080,
+  "entryClass": "com.stupidtree.hita.plugin.todo.TodoPlugin",
+  "minHostApi": 12,
+  "description": "T1 待办聚合：Grader 作业与 GeniusTA 导入。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "T1",
+    "todo"
+  ],
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 12,
+  "provides": [
+    "hita.core.todo"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "trustTier": "official"
+}

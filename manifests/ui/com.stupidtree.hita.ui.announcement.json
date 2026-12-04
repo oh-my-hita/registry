@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.announcement",
+  "name": "公告",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-announcement/releases/download/v0.1.1/plugin.apk",
+  "sha256": "d8cf19dc87f20ecb77faf3894a3a97b2ef78c65c88663b534c3ba3effa9ac503",
+  "size": 876692,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-announcement",
+  "capabilities": [
+    "hita.ui.announcement"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.announcement"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.announcement.AnnouncementUiPlugin",
+  "trustTier": "official"
+}

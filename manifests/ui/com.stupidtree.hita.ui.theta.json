@@ -1,0 +1,43 @@
+{
+  "id": "com.stupidtree.hita.ui.theta",
+  "name": "社区",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-theta/releases/download/v0.1.1/plugin.apk",
+  "sha256": "b8b77735196fd9b78ef8b4c73702318893ccc684992c0687d89068b0041f25d2",
+  "size": 879990,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-theta",
+  "capabilities": [
+    "hita.ui.theta"
+  ],
+  "mainTabs": [
+    {
+      "id": "theta",
+      "title": "社区",
+      "order": 50
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.theta"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.theta",
+      "version": "^0.1.0",
+      "optional": false,
+      "reason": "读取社区动态数据"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin",
+  "trustTier": "official"
+}
