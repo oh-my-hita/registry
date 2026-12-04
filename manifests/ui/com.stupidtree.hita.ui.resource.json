@@ -1,0 +1,43 @@
+{
+  "id": "com.stupidtree.hita.ui.resource",
+  "name": "课程资源（运行时）",
+  "version": "0.4.10",
+  "url": "https://github.com/oh-my-hita/ui-resource/releases/download/v0.4.10/plugin.apk",
+  "sha256": "a45d4e8b56ddcf613283ba09ed1d2468876229432c16e13b87e3b6b1e993291c",
+  "size": 915816,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-resource",
+  "capabilities": [
+    "hita.ui.resourceSearch"
+  ],
+  "mainTabs": [
+    {
+      "id": "resource",
+      "title": "课程资源",
+      "order": 30
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.resourceSearch"
+  ],
+  "dependencies": [
+    {
+      "capability": "hita.core.resource",
+      "version": "^0.1.0",
+      "optional": false,
+      "reason": "读取课程资源数据"
+    }
+  ],
+  "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin",
+  "trustTier": "official"
+}

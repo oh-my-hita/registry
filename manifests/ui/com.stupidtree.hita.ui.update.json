@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.update",
+  "name": "应用更新",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-update/releases/download/v0.1.1/plugin.apk",
+  "sha256": "fd2eed30a8606d1fe4765af553ff3d6b96ecce8fbf8a08d075cdb25dafed523f",
+  "size": 866312,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-update",
+  "capabilities": [
+    "hita.ui.update"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.update"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.update.UpdateUiPlugin",
+  "trustTier": "official"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.notice",
+  "name": "校园通知",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-notice/releases/download/v0.1.2/plugin.apk",
+  "sha256": "326ce8ae339e564862a2512039d4ce2517290c328bbda2b2f83aec8c7987bd2d",
+  "size": 880574,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-notice",
+  "capabilities": [
+    "hita.ui.notice"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.notice"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.notice.NoticeUiPlugin",
+  "trustTier": "official"
+}

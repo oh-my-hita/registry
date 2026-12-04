@@ -1,0 +1,28 @@
+{
+  "id": "com.stupidtree.hitax.timetable",
+  "name": "课表核心",
+  "version": "0.2.0",
+  "apiVersion": 14,
+  "url": "https://github.com/oh-my-hita/timetable-core/releases/download/v0.2.0/timetable-core.dex",
+  "sha256": "32cfd8a4c2a12f8f5af7e55c437d4036d15cc2b16d8af36bf16706aeb46a4e74",
+  "entryClass": "com.stupidtree.hitax.plugin.TimetableCorePlugin",
+  "minHostApi": 14,
+  "description": "T1 课表核心：数据库、ICS、同步与 TimetableService，无 UI。",
+  "author": "OH-MY-HITA",
+  "repo": "https://github.com/oh-my-hita/timetable-core",
+  "tags": [
+    "HITA",
+    "official",
+    "T1"
+  ],
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 14,
+  "provides": [
+    "hita.core.timetable"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "size": 172300,
+  "trustTier": "official"
+}

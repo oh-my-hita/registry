@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.credit",
+  "name": "学分统计",
+  "version": "0.1.1",
+  "url": "https://github.com/oh-my-hita/ui-credit/releases/download/v0.1.1/plugin.apk",
+  "sha256": "0b2c4fd1d6d6962a151e3d18f965e705b3aa015c5e5758e9c4eeded26adc330f",
+  "size": 868049,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-credit",
+  "capabilities": [
+    "hita.ui.credit"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.credit"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.credit.CreditUiPlugin",
+  "trustTier": "official"
+}

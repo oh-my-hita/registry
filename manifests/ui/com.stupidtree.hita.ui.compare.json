@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.compare",
+  "name": "课表对比",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-compare/releases/download/v0.1.2/plugin.apk",
+  "sha256": "05f1109f047af461057f91d7d5481649cc3185d735efb0d699d9440e6a889647",
+  "size": 871784,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-compare",
+  "capabilities": [
+    "hita.ui.compare"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.compare"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.compare.CompareUiPlugin",
+  "trustTier": "official"
+}

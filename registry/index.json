@@ -26,7 +26,8 @@
         "hita.core.campus"
       ],
       "dependencies": [],
-      "manifest": "plugin.json"
+      "manifest": "plugin.json",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.plugin.todo",
@@ -54,7 +55,8 @@
         "hita.core.todo"
       ],
       "dependencies": [],
-      "manifest": "plugin.json"
+      "manifest": "plugin.json",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hitax.eas",
@@ -82,7 +84,8 @@
       ],
       "dependencies": [],
       "manifest": "plugin.json",
-      "size": 613388
+      "size": 613388,
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hitax.resource",
@@ -109,7 +112,8 @@
       ],
       "dependencies": [],
       "manifest": "plugin.json",
-      "size": 48664
+      "size": 48664,
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hitax.theta",
@@ -136,7 +140,8 @@
         "hita.core.theta"
       ],
       "dependencies": [],
-      "manifest": "plugin.json"
+      "manifest": "plugin.json",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hitax.timetable",
@@ -163,7 +168,8 @@
       ],
       "dependencies": [],
       "manifest": "plugin.json",
-      "size": 172300
+      "size": 172300,
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hitax.user",
@@ -190,7 +196,8 @@
       ],
       "dependencies": [],
       "manifest": "plugin.json",
-      "size": 5476
+      "size": 5476,
+      "trustTier": "official"
     }
   ],
   "uiPlugins": [
@@ -230,7 +237,8 @@
         "com.kajimi.hita.ui.mudpig.play"
       ],
       "dependencies": [],
-      "entryClass": "com.kajimi.hita.ui.mudpig.MudPigUiPlugin"
+      "entryClass": "com.kajimi.hita.ui.mudpig.MudPigUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.ai",
@@ -265,7 +273,8 @@
         "hita.ui.ai"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.ai.AiUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.ai.AiUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.announcement",
@@ -293,7 +302,8 @@
         "hita.ui.announcement"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.announcement.AnnouncementUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.announcement.AnnouncementUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.appearance",
@@ -321,7 +331,8 @@
         "hita.ui.appearance"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.appearance.AppearanceUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.appearance.AppearanceUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.campus",
@@ -358,7 +369,8 @@
           "optional": false,
           "reason": "校园卡与图书馆数据由校园服务提供"
         }
-      ]
+      ],
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.community",
@@ -386,7 +398,8 @@
         "hita.ui.community"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.community.CommunityUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.community.CommunityUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.compare",
@@ -414,7 +427,8 @@
         "hita.ui.compare"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.compare.CompareUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.compare.CompareUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.credit",
@@ -442,7 +456,8 @@
         "hita.ui.credit"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.credit.CreditUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.credit.CreditUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.eas",
@@ -477,7 +492,8 @@
         "hita.ui.eas"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.eas.EasUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.eas.EasUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.group",
@@ -505,7 +521,8 @@
         "hita.ui.group"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.group.GroupUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.group.GroupUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.homework",
@@ -540,7 +557,8 @@
         "hita.ui.homework"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.homework.HomeworkUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.homework.HomeworkUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.links",
@@ -568,7 +586,8 @@
         "hita.ui.links"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.links.LinksUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.links.LinksUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.live",
@@ -596,7 +615,8 @@
         "hita.ui.live"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.live.LiveUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.live.LiveUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.news",
@@ -631,7 +651,8 @@
         "hita.ui.news"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.news.NewsUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.news.NewsUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.notice",
@@ -659,7 +680,8 @@
         "hita.ui.notice"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.notice.NoticeUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.notice.NoticeUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.reminder",
@@ -687,7 +709,8 @@
         "hita.ui.reminder"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.reminder.ReminderUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.reminder.ReminderUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.resource",
@@ -729,7 +752,8 @@
           "reason": "读取课程资源数据"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.resource.ResourceUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.score",
@@ -764,7 +788,8 @@
           "reason": "读取成绩数据"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.score.ScoreUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.share",
@@ -792,7 +817,8 @@
         "hita.ui.share"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.share.ShareUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.share.ShareUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.theta",
@@ -834,7 +860,8 @@
           "reason": "读取社区动态数据"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.theta.ThetaUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.timetable",
@@ -876,7 +903,8 @@
           "reason": "读取当前周与课程"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.timetable.TimetableUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.todo",
@@ -913,7 +941,8 @@
           "optional": false,
           "reason": "待办数据由 todo 核心提供"
         }
-      ]
+      ],
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.training",
@@ -948,7 +977,8 @@
           "reason": "读取培养方案数据"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.training.TrainingUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.update",
@@ -976,7 +1006,8 @@
         "hita.ui.update"
       ],
       "dependencies": [],
-      "entryClass": "com.stupidtree.hita.ui.update.UpdateUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.update.UpdateUiPlugin",
+      "trustTier": "official"
     },
     {
       "id": "com.stupidtree.hita.ui.user",
@@ -1018,9 +1049,11 @@
           "reason": "读取用户资料"
         }
       ],
-      "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin"
+      "entryClass": "com.stupidtree.hita.ui.user.UserUiPlugin",
+      "trustTier": "official"
     }
   ],
+  "desktopPlugins": [],
   "presets": [
     {
       "id": "hita-android-3.1.2",

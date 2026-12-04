@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.live",
+  "name": "直播课",
+  "version": "0.2.1",
+  "url": "https://github.com/oh-my-hita/ui-live/releases/download/v0.2.1/plugin.apk",
+  "sha256": "3a0cb3c3e1cc8d5c56bbe65a0dd6594bc9a6a2825266d0b87950bef6767f5b5b",
+  "size": 869939,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-live",
+  "capabilities": [
+    "hita.ui.live"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.live"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.live.LiveUiPlugin",
+  "trustTier": "official"
+}

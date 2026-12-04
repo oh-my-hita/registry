@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.homework",
+  "name": "作业",
+  "version": "0.1.2",
+  "url": "https://github.com/oh-my-hita/ui-homework/releases/download/v0.1.2/plugin.apk",
+  "sha256": "51375a7fdc33767e86a292086282e6157d9a16d32e64acb949d9e6a469e6f8ad",
+  "size": 882015,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-homework",
+  "capabilities": [
+    "hita.ui.homework"
+  ],
+  "mainTabs": [
+    {
+      "id": "homework",
+      "title": "作业",
+      "order": 5
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.homework"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.homework.HomeworkUiPlugin",
+  "trustTier": "official"
+}

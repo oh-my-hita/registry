@@ -1,8 +1,9 @@
-name: Update registry
+name: Update registry (legacy manual)
 
+# Legacy monolithic refresh workflow.
+# Scheduled cron has been disabled so automated runs do not overwrite the
+# sharded manifests/ + build-index.yml pipeline. Trigger manually only if needed.
 on:
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:

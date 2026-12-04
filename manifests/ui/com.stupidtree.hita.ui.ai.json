@@ -1,0 +1,36 @@
+{
+  "id": "com.stupidtree.hita.ui.ai",
+  "name": "AI 助手",
+  "version": "0.11.3",
+  "url": "https://github.com/oh-my-hita/ui-ai/releases/download/v0.11.3/plugin.apk",
+  "sha256": "7c9c8ed61e33bca1f9bad34f059a0b8764221ecd6e34a0c4499cab986ff07c01",
+  "size": 912044,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-ai",
+  "capabilities": [
+    "hita.ui.ai"
+  ],
+  "mainTabs": [
+    {
+      "id": "ai",
+      "title": "AI",
+      "order": 10
+    }
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.ai"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.ai.AiUiPlugin",
+  "trustTier": "official"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.ui.share",
+  "name": "课表分享",
+  "version": "0.2.4",
+  "url": "https://github.com/oh-my-hita/ui-share/releases/download/v0.2.4/plugin.apk",
+  "sha256": "c4b066fbfb33a044a50362e013c94f19649f99acbceeee8ce92517409b4d2486",
+  "size": 915403,
+  "minHostApi": 10,
+  "description": "OH-MY-HITA 官方界面插件",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official"
+  ],
+  "repo": "https://github.com/oh-my-hita/ui-share",
+  "capabilities": [
+    "hita.ui.share"
+  ],
+  "composeVersion": "1.9.4",
+  "schema": 2,
+  "type": "ui",
+  "requiresApi": 11,
+  "provides": [
+    "hita.ui.share"
+  ],
+  "dependencies": [],
+  "entryClass": "com.stupidtree.hita.ui.share.ShareUiPlugin",
+  "trustTier": "official"
+}

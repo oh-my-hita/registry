@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hitax.eas",
+  "name": "教务核心",
+  "version": "0.3.6",
+  "apiVersion": 14,
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/eas-core-v0.3.6/eas-core.dex",
+  "sha256": "60dc6e18e7a6e692f8def4bebdcee20a56d074d19b6ecc186d1a41218a71cbf8",
+  "entryClass": "com.stupidtree.hitax.plugin.EasCorePlugin",
+  "minHostApi": 14,
+  "description": "T1 教务 headless 核心（认证/成绩/考试/空教室/培养计划/选课池）",
+  "author": "OH-MY-HITA",
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "tags": [
+    "HITA",
+    "official",
+    "T1"
+  ],
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 14,
+  "provides": [
+    "hita.core.eas",
+    "hita.core.courseCatalog"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "size": 613388,
+  "trustTier": "official"
+}

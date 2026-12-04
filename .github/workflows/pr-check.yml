@@ -1,0 +1,133 @@
+name: PR Registry Check
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run offline unit tests
+        run: python3 -B scripts/test_registry.py
+
+      - name: Build index from sharded manifests into temp file
+        run: python3 -B scripts/build_index.py --output "${RUNNER_TEMP}/index.json"
+
+      - name: Validate manifests, trust policy, and compiled index
+        run: |
+          python3 -B scripts/verify_registry.py \
+            --index "${RUNNER_TEMP}/index.json" \
+            --manifests-dir manifests \
+            --policy policy/trusted-providers.json
+
+      - name: Check registry/index.json sync when modified in PR
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if git diff --name-only "origin/${BASE_REF}...HEAD" -- registry/index.json | grep -q .; then
+            python3 -B scripts/build_index.py --check
+          else
+            echo "registry/index.json untouched in PR (will be rebuilt automatically on merge to main)"
+          fi
+
+      - name: Verify remote artifact reachability, size, and SHA-256 for changed manifests
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          python3 -B - <<'PY'
+          import json
+          import os
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          base_ref = os.environ["BASE_REF"]
+          diff_out = subprocess.check_output(
+              [
+                  "git",
+                  "diff",
+                  "--name-only",
+                  "--diff-filter=ACMR",
+                  f"origin/{base_ref}...HEAD",
+                  "--",
+                  "manifests/",
+              ],
+              text=True,
+          )
+          changed = [p.strip() for p in diff_out.splitlines() if p.strip().endswith(".json")]
+          if not changed:
+              print("No added or modified manifest JSON files; skipping remote artifact check.")
+              sys.exit(0)
+
+          # Load artifact fingerprints already present on base branch so unchanged
+          # legacy entries (e.g. during migration or metadata-only edits) are skipped.
+          base_fingerprints = {}
+          try:
+              base_index_raw = subprocess.check_output(
+                  ["git", "show", f"origin/{base_ref}:registry/index.json"],
+                  text=True,
+              )
+              base_index = json.loads(base_index_raw)
+              for section in ("plugins", "uiPlugins", "desktopPlugins"):
+                  for item in base_index.get(section) or []:
+                      if isinstance(item, dict) and isinstance(item.get("id"), str):
+                          base_fingerprints[item["id"]] = (
+                              item.get("url"),
+                              item.get("sha256"),
+                              item.get("size"),
+                              item.get("versions"),
+                          )
+          except (subprocess.CalledProcessError, json.JSONDecodeError):
+              pass
+
+          targets = []
+          for rel in changed:
+              path = Path(rel)
+              if not path.exists():
+                  continue
+              data = json.loads(path.read_text(encoding="utf-8"))
+              fp = (
+                  data.get("url"),
+                  data.get("sha256"),
+                  data.get("size"),
+                  data.get("versions"),
+              )
+              if data.get("id") in base_fingerprints and base_fingerprints[data["id"]] == fp:
+                  print(f"SKIP unchanged legacy artifact: {rel}")
+                  continue
+              targets.append(rel)
+
+          if not targets:
+              print("All changed manifests match existing base artifact fingerprints; skipping remote downloads.")
+              sys.exit(0)
+
+          print("Verifying remote artifacts for:", ", ".join(targets), flush=True)
+          cmd = [
+              sys.executable,
+              "-u",
+              "-B",
+              "scripts/verify_registry.py",
+              "--index",
+              str(Path(os.environ["RUNNER_TEMP"]) / "index.json"),
+              "--manifests-dir",
+              "manifests",
+              "--policy",
+              "policy/trusted-providers.json",
+              "--verify-remote",
+              *targets,
+          ]
+          sys.exit(subprocess.call(cmd))
+          PY

@@ -1,0 +1,29 @@
+{
+  "id": "com.stupidtree.hita.plugin.campus",
+  "name": "校园服务",
+  "version": "0.1.1",
+  "apiVersion": 12,
+  "url": "https://github.com/oh-my-hita/official-plugins/releases/download/campus-core-v0.1.1/campus-core.dex",
+  "sha256": "8bc31c272998e3425c34f8bdeaf741abd68b1d4f0ea900efef5d2c0ca401129e",
+  "size": 236964,
+  "entryClass": "com.stupidtree.hita.plugin.campus.CampusPlugin",
+  "minHostApi": 12,
+  "description": "T1 校园服务：校园卡、静音仓、图书馆智慧墙、实验中心。",
+  "author": "OH-MY-HITA",
+  "tags": [
+    "HITA",
+    "official",
+    "T1",
+    "campus"
+  ],
+  "repo": "https://github.com/oh-my-hita/official-plugins",
+  "schema": 2,
+  "type": "dex",
+  "requiresApi": 12,
+  "provides": [
+    "hita.core.campus"
+  ],
+  "dependencies": [],
+  "manifest": "plugin.json",
+  "trustTier": "official"
+}
