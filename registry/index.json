@@ -656,6 +656,70 @@
     },
     {
       "schema": 2,
+      "id": "com.stupidtree.hita.ui.next.life",
+      "type": "ui",
+      "name": "生活",
+      "version": "0.1.0",
+      "trustTier": "official",
+      "repo": "https://github.com/oh-my-hita/official-plugins",
+      "requiresApi": 15,
+      "apiVersion": 15,
+      "minHostApi": 15,
+      "minSdk": 23,
+      "entryClass": "com.stupidtree.hita.ui.next.life.NextLifeUiPlugin",
+      "provides": [
+        "hita.ui.next.life"
+      ],
+      "dependencies": [],
+      "permissions": [],
+      "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-life-v0.1.0/ui-next-life.apk",
+      "sha256": "987deb6ea6fcf8e7c07a8f1df50ae48c357ee6bad9fc1e93e16dda27ff7a525b",
+      "size": 833668,
+      "artifact": {
+        "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-life-v0.1.0/ui-next-life.apk",
+        "sha256": "987deb6ea6fcf8e7c07a8f1df50ae48c357ee6bad9fc1e93e16dda27ff7a525b",
+        "size": 833668
+      },
+      "yanked": false,
+      "versions": [
+        {
+          "schema": 2,
+          "id": "com.stupidtree.hita.ui.next.life",
+          "type": "ui",
+          "version": "0.1.0",
+          "requiresApi": 15,
+          "apiVersion": 15,
+          "minHostApi": 15,
+          "minSdk": 23,
+          "entryClass": "com.stupidtree.hita.ui.next.life.NextLifeUiPlugin",
+          "provides": [
+            "hita.ui.next.life"
+          ],
+          "dependencies": [],
+          "permissions": [],
+          "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-life-v0.1.0/ui-next-life.apk",
+          "sha256": "987deb6ea6fcf8e7c07a8f1df50ae48c357ee6bad9fc1e93e16dda27ff7a525b",
+          "size": 833668,
+          "artifact": {
+            "url": "https://github.com/oh-my-hita/official-plugins/releases/download/ui-next-life-v0.1.0/ui-next-life.apk",
+            "sha256": "987deb6ea6fcf8e7c07a8f1df50ae48c357ee6bad9fc1e93e16dda27ff7a525b",
+            "size": 833668
+          },
+          "yanked": false,
+          "composeVersion": "1.9.4",
+          "capabilities": [
+            "hita.ui.next.life"
+          ]
+        }
+      ],
+      "composeVersion": "1.9.4",
+      "capabilities": [
+        "hita.ui.next.life"
+      ],
+      "description": "OH-MY-HITA Next 原创整合包「生活」：聚合大学城校园卡余额与账单、5 套宿舍水电费查询及大学城体育中心空场与门票只读速览。"
+    },
+    {
+      "schema": 2,
       "id": "com.stupidtree.hita.ui.next.profile",
       "type": "ui",
       "name": "我的",
@@ -2176,13 +2240,13 @@
     {
       "id": "oh-my-hita-next",
       "name": "OH-MY-HITA Next",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "OH-MY-HITA Original",
       "minHostApi": 15,
       "shell": "oh-my-hita-next",
       "author": "OH-MY-HITA",
       "repo": "https://github.com/oh-my-hita/official-plugins",
-      "description": "OH-MY-HITA 原创现代整合包：采用 Quiet Craft 学院视觉语言与精简 4-Tab 架构（今日 / 课表 / 学习 / 我的），聚合课表、教务成绩、培养方案、空教室与作业实验。",
+      "description": "OH-MY-HITA 原创现代整合包：采用 Quiet Craft 学院视觉语言与 5-Tab 架构（今日 / 课表 / 学习 / 生活 / 我的），聚合课表、教务成绩、大学城校园卡/宿舍水电/体育空场、培养方案与作业实验。",
       "migration": [
         "timetable.ics"
       ],
@@ -2234,6 +2298,11 @@
           "required": true
         },
         {
+          "id": "com.stupidtree.hita.ui.next.life",
+          "kind": "ui",
+          "required": true
+        },
+        {
           "id": "com.stupidtree.hita.ui.next.profile",
           "kind": "ui",
           "required": true
@@ -2277,9 +2346,16 @@
           "required": true
         },
         {
+          "id": "com.stupidtree.hita.ui.next.life",
+          "title": "生活",
+          "order": 3,
+          "iconAsset": "builtin:toys",
+          "required": true
+        },
+        {
           "id": "com.stupidtree.hita.ui.next.profile",
           "title": "我的",
-          "order": 3,
+          "order": 4,
           "iconAsset": "builtin:navigation",
           "required": true
         }

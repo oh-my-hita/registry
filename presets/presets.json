@@ -549,13 +549,13 @@
   {
     "id": "oh-my-hita-next",
     "name": "OH-MY-HITA Next",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "source": "OH-MY-HITA Original",
     "minHostApi": 15,
     "shell": "oh-my-hita-next",
     "author": "OH-MY-HITA",
     "repo": "https://github.com/oh-my-hita/official-plugins",
-    "description": "OH-MY-HITA 原创现代整合包：采用 Quiet Craft 学院视觉语言与精简 4-Tab 架构（今日 / 课表 / 学习 / 我的），聚合课表、教务成绩、培养方案、空教室与作业实验。",
+    "description": "OH-MY-HITA 原创现代整合包：采用 Quiet Craft 学院视觉语言与 5-Tab 架构（今日 / 课表 / 学习 / 生活 / 我的），聚合课表、教务成绩、大学城校园卡/宿舍水电/体育空场、培养方案与作业实验。",
     "migration": [
       "timetable.ics"
     ],
@@ -607,6 +607,11 @@
         "required": true
       },
       {
+        "id": "com.stupidtree.hita.ui.next.life",
+        "kind": "ui",
+        "required": true
+      },
+      {
         "id": "com.stupidtree.hita.ui.next.profile",
         "kind": "ui",
         "required": true
@@ -650,9 +655,16 @@
         "required": true
       },
       {
+        "id": "com.stupidtree.hita.ui.next.life",
+        "title": "生活",
+        "order": 3,
+        "iconAsset": "builtin:toys",
+        "required": true
+      },
+      {
         "id": "com.stupidtree.hita.ui.next.profile",
         "title": "我的",
-        "order": 3,
+        "order": 4,
         "iconAsset": "builtin:navigation",
         "required": true
       }
